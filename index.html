@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lovely Chawla — Software Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Lovely Chawla</h1>
+      <nav>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul id="navList" class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <h2>Hi, I'm <span class="accent">Lovely</span></h2>
+        <p class="role">Software Developer</p>
+        <p class="lead">I am passionate and explorer of new things and fields to work on and usually try to waste less of my time as much as possible.</p>
+        <div class="cta-row">
+          <a href="https://www.linkedin.com/in/lovelychawla" class="btn" href="linkedin">LinkedIn</a>
+          <a href="https://github.com/lovelychawla17" class="btn ghost" href="#github">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="avatar">LC</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <h3>About</h3>
+      <p>I build useful things — web apps, small tools and experiments. I enjoy learning new technologies, improving workflows, and applying practical solutions to real problems. I prefer efficient work and continuous learning.</p>
+    </section>
+
+    <section class="section container" id="skills">
+      <h3>Skills</h3>
+      <div class="skills-grid">
+        <div class="skill">JavaScript </div>
+        <div class="skill">HTML5 &amp; CSS3</div>
+        <div class="skill">React &amp; Frontend</div>
+        <div class="skill">Node.js &amp; Express</div>
+        <div class="skill">REST APIs</div>
+        <div class="skill">Git &amp; GitHub</div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <h3>Projects</h3>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h4>Trendz - The E-commerce Website</h4>
+          <p>A stylish and fully functional e-commerce platform built with <b>"HTML, CSS, JavaScript, Node.js, Express.js, and MySQL." </b>Features include product browsing, cart management, and a responsive Youth friendly design with dynamic backend integration.</p>
+          <p class="links"><a target="_blank" rel="noopener">GitHub</a> · <a href="https://lovelychawla17.github.io/Trendz" target="_blank" class="project-link" rel="noopener">Trendz</a></p>
+        </article>
+
+        <article class="project-card">
+          <h4>Project Two — Another App</h4>
+          <p>Short description of project two. Replace this with real content and links to your repo or demo.</p>
+          <p class="links"><a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <h3>Contact</h3>
+      <p>Want to collaborate or have a project?</p>
+
+      <form id="contactForm" action="https://formspree.io/f/xldolppw" method="POST">
+        <h2>Contact Me</h2>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Made with ♥ by Lovely Chawla</p>
+      <p class="socials">
+        <a href="#" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
